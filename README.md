@@ -13,3 +13,4 @@ Just run game.py using the command line.
 ```
 python game.py
 ```
+or try out at https://pyterm.hackclub.com/AJGecko/Guess-With-Gustav
