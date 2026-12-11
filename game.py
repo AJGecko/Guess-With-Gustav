@@ -55,8 +55,8 @@ def game(name=None):
                 print(f"I played this game for 10 years and I never guessed the number {random_number} in {attempts} attempts. You are a true master of guessing, {name}!")
                 print("Just kidding! You are horrible at this game. Maybe you should try something else.")
             break
-    goodbye = input("Do you want to play again? (yes/no): ")
-    if goodbye.lower() == "yes":
+    goodbye = input("Do you want to play again? (yes/NO): ")
+    if goodbye.lower() == "yes" or goodbye.lower() == "y":
         if attempts > 65:
             print("Why...?")
         game(name)
